@@ -4,7 +4,7 @@
 
 ## API Key
 
-To obtain an API key, please send me a message on either Patreon or Discord and I will issue you one. Once you have one, you don't need to get a new one. You only need to set one key in the settings for the whole world. You may share a key with your friends, but note that their usage will count against your cap.
+To obtain an API key, please send me a message on either Patreon or Discord and I will issue you one. Once you have one, you don't need to get a new one. You only need to set one key in the settings for the whole world. You may share a key with your friends, but note that their usage will count against your cap. The same API key will work for both Intelligent GM Assistant as well as Intelligent NPCs.
 
 # Usage
 
