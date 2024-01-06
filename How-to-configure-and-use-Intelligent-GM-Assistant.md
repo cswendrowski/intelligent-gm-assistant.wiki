@@ -27,6 +27,8 @@ The Assistant isn't very useful without content to reference. Drag a Journal or 
 
 ### Changing File Visibility
 
+*GM / GM Assistant only*
+
 By default, Files are uploaded as GM-only. Each user will only be able to ask questions of Files they have visibility to.
 
 As a GM, you can edit both the name of the File and who has access to it by clicking the "Edit" button. The current File visibility is visible as an icon by the file name:
