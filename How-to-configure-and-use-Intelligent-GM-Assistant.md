@@ -66,6 +66,13 @@ In the text input field, ask a question of your content, then hit enter. It will
 
 *Gif truncated*
 
+### Sending a message to Chat Log
+
+It's often helpful to share an answer with the rest of the group. You can right click an answer and hit "Send to Chat" to send it to the Chat Log
+
+![image](https://github.com/cswendrowski/intelligent-gm-assistant/assets/15639841/7f0a8c01-c821-403a-bbcf-ca0e8e59d93a)
+
+
 ### Referencing Sources
 
 The Assistant will usually back up it's answers with a link to the source(s) it used. You can hover over these tooltips to see the context it pulled from, and in cases where you see the Book icon, you can click to open up that Journal Page.
